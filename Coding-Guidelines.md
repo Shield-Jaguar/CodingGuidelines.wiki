@@ -65,6 +65,12 @@ _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.co
 * Use defensive coding style
 	* if you have object just use it, no need to validate
 	* all validations should be checked during construction 
+* Avoid Loops
+	* Converts Loops into LINQ
+	* Code that cannot be translated into LINQ should be written in Extension Method
+* Collections should always be initialised. 
+	* Avoid checking for nulls for collections
+	* Use `IEnumerable<T>` or `IReadonlyCollection` avoid using Raw `List<T>`
 
 
 # .NET version
@@ -95,13 +101,7 @@ Environment variables are configured through appsettings json files.
     * Avoid Data Annotations
 * If Enums have some logic involved then use classes (Concept form Java Language)
 	* Recommend Library [Smart Enum](https://github.com/ardalis/SmartEnum)
-* Avoid Loops
-	* Converts Loops into LINQ
-	* Code that cannot be translated into LINQ should be written in Extension Method
-* Collections should always be initialised. 
-	* Avoid checking for nulls for collections
-	* Use `IEnumerable<T>` or `IReadonlyCollection` avoid using Raw `List<T>`
-	* 
+
 
 # Date and time
 
