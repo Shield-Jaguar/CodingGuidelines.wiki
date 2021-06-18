@@ -1,8 +1,9 @@
+
 * As a base for all our coding guidelines we use the standards given by the coding language we are using
 	* Microsoft .NET guidelines:
 		* [Design guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/)
 		* [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
-		* Use C# convention for abbrivations
+		* Use C# convention for abbreviations
 		    * Correct `ApiMatic` wrong: `APIMatic`
 		    * Correct `CsConstants` wrong `CSConstants`
 	* Each language must follow official guidelines respectively
@@ -28,6 +29,15 @@ public FooController(IFooService fooService)
 ```
 * Create one file per class (nesting of classes is allowed)
 * Use [StringInterpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated) `$""` in place of `String.Format()`
+* Use `Environment.NewLine` instead of `\r\n` etc. **for cross platform scenarios take newline character as input**
+* Use `String.Empty` instead of `""`
+* A function length should generally be less than **30 lines** and class should be less than **100 lines**. _These values may change in future_
+* Avoid using C# enums, Try to use classes to for each enum type.
+* Avoid returning Null from a method.
+* Use `var` instead of type Name.
+* Avoid naming all classes manager use descriptive names [Examples](https://stackoverflow.com/questions/1866794/naming-classes-how-to-avoid-calling-everything-a-whatevermanager ) 
+* Use more descriptive names to name container classes [Examples](https://stackoverflow.com/a/35341664/1735196)
+* Class must implement `IDisposable` if contains a private reference to unmanaged Resource Ex: `Stream`
 * Single if statements should not be written with braces.
 ```
 if (condition)
@@ -55,9 +65,6 @@ internal static string GetControllerNamespaceFromPostfix(string postfix)
 			* SplitByCharacter()
 	* StringEncodingUtils
 			* UrlEncode()
-			* AsciiEncode()
-
-
 
 # Best Practices
 _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.com/articles) Writer of course [Make your code More Object Oriented](https://app.pluralsight.com/library/courses/c-sharp-code-more-object-oriented/table-of-contents)_
@@ -68,7 +75,8 @@ _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.co
 * Avoid Loops
 	* Converts Loops into LINQ
 	* Code that cannot be translated into LINQ should be written in Extension Method
-* Collections should always be initialised. 
+* Collections should always be initialized. 
+	* Never return null as collection return empty collection `Enumerable<T>.Empty()`
 	* Avoid checking for nulls for collections
 	* Use `IEnumerable<T>` or `IReadonlyCollection` avoid using Raw `List<T>`
 
@@ -81,13 +89,13 @@ All libraries should be target .NET Standard 2.0 with C# 8.0
     * Future plans to support Nullable [reference types](https://docs.microsoft.com/en-us/dotnet/csharp/nullable-references)
 
 # Environments
-
-Environment variables are configured through appsettings json files.
-	Avoid harding different configuration in code (No code should be commented just to run an particular configuration) 
+* Environment variables are configured through appsettings json files.
+* Avoid harding different configuration in code (No code should be commented just to run an particular configuration) 
 
 
 
 # Automated Tests
+* Use [FluentAssertions](https://github.com/fluentassertions/fluentassertions) to test asserts
 * Unit Tests
 	* Create a test project for each project that should be tested. Name it like so: ```{project-name}-unit-tests```
 	* Write Unit Tests for business critical code
@@ -101,19 +109,16 @@ Environment variables are configured through appsettings json files.
     * Avoid Data Annotations
 * If Enums have some logic involved then use classes (Concept form Java Language)
 	* Recommend Library [Smart Enum](https://github.com/ardalis/SmartEnum)
-
+* For .net command line parsing https://github.com/dotnet/command-line-api
+	* Example usage (https://github.com/grpc/grpc-dotnet/tree/master/src/dotnet-grpc)
 
 # Date and time
-
-Best practices taken from [here](https://stackoverflow.com/a/9489668/989148), [here](https://www.moesif.com/blog/technical/timestamp/manage-datetime-timestamp-timezones-in-api/#) and [here](http://apiux.com/2013/03/20/5-laws-api-dates-and-times/)
 
 Use ISO 8601 for formatting dates. It's humanly readable and contains the timezone when time is included.
 
 Dates with time: `yyyy-MM-dd'T'HH:mm:ssZ`. Use this format when the time part is important.
 Dates without time: `yyyy-MM-dd`. Use this format when the time part is not needed.
 
-Validate that dates passed in requests are correctly formatted.
-
-When using dates with time accept any timezone in the requests.
-
-Return dates in UTC.
+* Validate that dates passed in requests are correctly formatted.
+* When using dates with time accept any timezone in the requests.
+* Return dates in UTC.
