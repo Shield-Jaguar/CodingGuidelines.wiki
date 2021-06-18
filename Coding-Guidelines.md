@@ -10,7 +10,7 @@
 * The root namespace is `ApiMatic`
     * This can be configured in in .csproj file if the project name is not prefixed with ApiMatic `<RootNamespace>ApiMatic</RootNamespace>`
 * Use [EditorConfig](https://docs.microsoft.com/en-us/visualstudio/ide/create-portable-custom-editor-options) to enforce coding styles in Visual Studio
-    *  this is alternative to stylecop (an standard .editorconfig file will be checked-in with source code)
+    *  this is alternative to stylecop (a standard .editorconfig file will be checked-in with source code)
 * Follow the [SOLID design principles](https://en.wikipedia.org/wiki/SOLID)
 * Use an IoC (Inversion of Control) framework to support making loosely coupled and testable code
 	* https://docs.microsoft.com/en-us/dotnet/core/extensions/dependency-injection
