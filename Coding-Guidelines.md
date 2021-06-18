@@ -38,7 +38,7 @@ public FooController(IFooService fooService)
 * Avoid naming all classes manager use descriptive names [Examples](https://stackoverflow.com/questions/1866794/naming-classes-how-to-avoid-calling-everything-a-whatevermanager ) 
 * Use more descriptive names to name container classes [Examples](https://stackoverflow.com/a/35341664/1735196)
 * Class must implement `IDisposable` if contains a private reference to unmanaged Resource Ex: `Stream`
-* Single if statements should not be written without braces.
+* Single line if statements be written without braces.
 ```
 if (condition)
     expression;
