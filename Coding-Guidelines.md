@@ -61,10 +61,10 @@ internal static string GetControllerNamespaceFromPostfix(string postfix)
 	    * ToSentenceCase()
             * ToLowerCase()
 	* StringSplitUtils
-			* SplitByWord()
-			* SplitByCharacter()
+	    * SplitByWord()
+	    * SplitByCharacter()
 	* StringEncodingUtils
-			* UrlEncode()
+	    * UrlEncode()
 
 # Best Practices
 _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.com/articles) Writer of course [Make your code More Object Oriented](https://app.pluralsight.com/library/courses/c-sharp-code-more-object-oriented/table-of-contents)_
