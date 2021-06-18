@@ -41,7 +41,7 @@ public FooController(IFooService fooService)
 * Single if statements should not be written with braces.
 ```
 if (condition)
-	expression;
+    expression;
 ```
 * Use Expression Body for One line Methods/Functions
 ``` 
@@ -58,8 +58,8 @@ internal static string GetControllerNamespaceFromPostfix(string postfix)
 
    Can be divided into smaller utils classes
 	* StringCaseUtils
-			* SentenceCase 
-			* LowerCase
+	    * ToSentenceCase()
+            * ToLowerCase()
 	* StringSplitUtils
 			* SplitByWord()
 			* SplitByCharacter()
