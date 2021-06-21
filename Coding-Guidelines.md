@@ -31,6 +31,7 @@ public FooController(IFooService fooService)
 * Use [StringInterpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated) `$""` in place of `String.Format()`
 * Use `Environment.NewLine` instead of `\r\n` etc. **for cross platform scenarios take newline character as input**
 * Use `String.Empty` instead of `""`
+* Maximum Column Length of a file should be 120 characters (Reformat code into multiple lines if exceeding this number)
 * A function length should generally be less than **30 lines** and class should be less than **100 lines**. _These values may change in future_
 * Avoid using C# enums, Try to use classes to for each enum type.
 * Avoid returning Null from a method.
