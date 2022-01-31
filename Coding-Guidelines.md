@@ -59,13 +59,13 @@ internal static string GetControllerNamespaceFromPostfix(string postfix)
 
    Can be divided into smaller utils classes
 	* StringCaseUtils
-	    * ToSentenceCase()
-            * ToLowerCase()
+	    * ToSentence()
+            * ToLower()
 	* StringSplitUtils
-	    * SplitByWord()
-	    * SplitByCharacter()
+	    * ByWord()
+	    * ByCharacter()
 	* StringEncodingUtils
-	    * UrlEncode()
+	    * Url()
 
 # Best Practices
 _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.com/articles) Writer of course [Make your code More Object Oriented](https://app.pluralsight.com/library/courses/c-sharp-code-more-object-oriented/table-of-contents)_
