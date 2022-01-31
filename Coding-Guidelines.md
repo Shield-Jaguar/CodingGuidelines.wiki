@@ -84,9 +84,9 @@ _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.co
 
 # .NET version
 
-All console Project should use this .NET Core version: 3.1 (LTS release)
-    * Future Plans for .Net 5
-All libraries should be target .NET Standard 2.0 with C# 8.0
+All console Project should use this .NET Core version: 6.0 (LTS release)
+    * Future Plans for .Net 6
+All libraries should be target .NET Standard 2.0 with C# 8.0 (core projects .net 6 and c# latest/10.0)
     * Future plans to support Nullable [reference types](https://docs.microsoft.com/en-us/dotnet/csharp/nullable-references)
 
 # Environments
