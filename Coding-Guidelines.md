@@ -69,7 +69,7 @@ internal static string GetControllerNamespaceFromPostfix(string postfix)
 
 # Best Practices
 _Following guidelines are from the author [Zoran Horvat](https://codinghelmet.com/articles) Writer of course [Make your code More Object Oriented](https://app.pluralsight.com/library/courses/c-sharp-code-more-object-oriented/table-of-contents)_
-* A class should contain only one public Method. 
+* Ideally, a class should contain only one public Method. 
 * Use defensive coding style
 	* if you have object just use it, no need to validate
 	* all validations should be checked during construction 
