@@ -27,6 +27,7 @@
     
 
 ###Example:
+
     new ServiceExecutionJoinPoint(
       DistributedQueryAnalyzer.forwardQueryResult(
         NotificationSchemaManager.getAbstractSchemaMapper(
